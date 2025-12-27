@@ -1,0 +1,20 @@
+{
+  "name": "bug-busters-backend",
+  "version": "1.0.0",
+  "description": "Minimal Express server for the Bug Busters leaderboard",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "bug-busters",
+    "leaderboard",
+    "express"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2"
+  }
+}

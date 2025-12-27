@@ -1,0 +1,84 @@
+{
+  "note": "Manifest after documentation and runbook",
+  "model": "gpt-5.1-codex",
+  "sandbox": "workspace-write",
+  "snapshot_sha256": "f36ebae220b87e17b6aff6e8f78c56f2ede44c9ac0905e3194edf8afbf7defc1",
+  "files": {
+    "RUNBOOK.md": {
+      "sha256": "f44b37d7e6bbc183af907d085860aacca74a6ffc7ccd64e41f4a3e90f57a0bd6",
+      "size": 5641
+    },
+    "README.md": {
+      "sha256": "f76a4b7e3f0144dd160f2c9dfec6f347c55242a664089861ba9f33b8188230a4",
+      "size": 4504
+    },
+    "REQUIREMENTS.md": {
+      "sha256": "08082996aea8dba64b8200fc8a797954d282af33309a7ca565c8a9a71bd30d72",
+      "size": 1490
+    },
+    "TEST.md": {
+      "sha256": "f70827e162a6f48f61f8a3475fca10ccd96ecc73d5c26021479b3b09836c98c7",
+      "size": 1459
+    },
+    "AGENT_TASKS.md": {
+      "sha256": "f10c340046871d07b1276f08a79371e7458c10ecdfe27bc38f8303b2f9bbf26d",
+      "size": 1792
+    },
+    ".pipeline_plan.json": {
+      "sha256": "dc197fdc20f5bd94a3e5ce6bd8c4e6d6273a37313cdd1cf13901261412defc30",
+      "size": 2073
+    },
+    ".pipeline_manifest.json": {
+      "sha256": "dd82a77fa9eed0bb41675549c2fdc7b3c7e8884a8b97821c510075d56c932bd8",
+      "size": 2561
+    },
+    ".pipeline_plan_schema.json": {
+      "sha256": "a515d790effb8d75fa0072901d2d83eb959843923c25b7c5da7ee68b1578fad7",
+      "size": 1314
+    },
+    "multi_agent_workflow_deterministic.py": {
+      "sha256": "83237ef50e7eaa8be343107c14cc968407b759b7ff359bc1ff5294e849b73646",
+      "size": 32859
+    },
+    "backend/package.json": {
+      "sha256": "8fa19a3990734a79b9fa75d99e4949a84cc0beb95d76151e77f898bb8bc3fdde",
+      "size": 387
+    },
+    "backend/README.md": {
+      "sha256": "a397e973ec57b557d9b72264624d7f43e21c519593ac81b220ead151224eb27f",
+      "size": 632
+    },
+    "backend/server.js": {
+      "sha256": "6a2be970b64e7ddae4f4aee1ae4fe1830bd875f435a62120e0405258882502bf",
+      "size": 1351
+    },
+    "tests/test.sh": {
+      "sha256": "04e7578360a56479192b2a47ff4ce0006798e58c6c4242e0eeac5d9792910390",
+      "size": 875
+    },
+    "tests/TEST_PLAN.md": {
+      "sha256": "dcdd344a30a1ee6aafa6fc4e08d548a62ee7fbc080966aca9cc584737028c827",
+      "size": 2854
+    },
+    "frontend/game.js": {
+      "sha256": "6edabc4dcc98b1ae558d5b0c32d04c06a2016ac37611c14ce57da853e2cbd956",
+      "size": 8968
+    },
+    "frontend/styles.css": {
+      "sha256": "ca592708db8c22d74fe5def8f4ac0ef361151530a0d92f0233906cd178fa503e",
+      "size": 7144
+    },
+    "frontend/index.html": {
+      "sha256": "6652e82e4f9635e766e9b6b597cb88fb664309dc42c57b217b643d7bde15cf22",
+      "size": 3369
+    },
+    "design/wireframe.md": {
+      "sha256": "37423c57e00d862c05a07cdd2510912c9cfe7a65b3f1a58bf1248aa0a488ecd1",
+      "size": 2281
+    },
+    "design/design_spec.md": {
+      "sha256": "f047b98022a638b6cf909dfe9784c45f8175cfac0c24e29f63afe90999feabad",
+      "size": 5761
+    }
+  }
+}

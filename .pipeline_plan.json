@@ -1,0 +1,67 @@
+{
+  "project_name": "Bug Busters",
+  "roles": [
+    {
+      "name": "Project Manager",
+      "required_outputs": [
+        "plan/overview.md"
+      ],
+      "success_checks": [
+        "Plan aligns with requirements for single-screen 20-second Bug Busters game",
+        "All roles have clear deliverables and dependencies noted"
+      ]
+    },
+    {
+      "name": "Designer",
+      "required_outputs": [
+        "design/ui-spec.md",
+        "design/wireframe.png"
+      ],
+      "success_checks": [
+        "Spec defines layout, colors, typography, interactions, and timer/score display",
+        "Wireframe communicates screen arrangement for game area, controls, and leaderboard section"
+      ]
+    },
+    {
+      "name": "Frontend Developer",
+      "required_outputs": [
+        "frontend/index.html",
+        "frontend/styles.css",
+        "frontend/game.js"
+      ],
+      "success_checks": [
+        "Game area renders bug that moves randomly, clickable for points",
+        "Score updates live, timer ends game at 20s with final score shown",
+        "Optional leaderboard UI hooks into backend endpoints if available"
+      ]
+    },
+    {
+      "name": "Backend Developer",
+      "required_outputs": [
+        "backend/server.js",
+        "backend/README.md"
+      ],
+      "success_checks": [
+        "Express server exposes GET /health, GET /scores, POST /scores",
+        "Scores stored in memory with top-10 trimming and basic validation documented"
+      ]
+    },
+    {
+      "name": "Tester",
+      "required_outputs": [
+        "testing/test-plan.md",
+        "testing/check_routes.sh"
+      ],
+      "success_checks": [
+        "Test plan covers UI interactions, timer end state, and API routes",
+        "Script hits /health and /scores endpoints, verifying responses"
+      ]
+    }
+  ],
+  "global_constraints": [
+    "Keep implementation framework-free and beginner-friendly",
+    "All resources stored in memory; no external DB",
+    "Organize deliverables in clearly named folders under workspace",
+    "Ensure files remain concise and readable"
+  ]
+}

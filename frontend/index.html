@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bug Busters</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <p class="eyebrow">Arcade Reflex Challenge</p>
+        <h1>Bug Busters</h1>
+        <p class="tagline">Hone your reflexes. Click the bug before time runs out!</p>
+      </header>
+
+      <section class="status-row" aria-label="Round status">
+        <article class="status-card" id="timerCard" aria-live="polite">
+          <p class="status-label">Time Left</p>
+          <p class="status-value" id="timeValue">20</p>
+          <p class="status-subtext" id="timeStatus">Ready?</p>
+        </article>
+        <article class="status-card" id="scoreCard" aria-live="polite">
+          <p class="status-label">Score</p>
+          <p class="status-value" id="scoreValue">0</p>
+          <p class="status-subtext">Keep clicking!</p>
+        </article>
+        <div class="controls">
+          <div class="control-buttons">
+            <button id="startBtn" class="btn primary">Start Hunt</button>
+            <button id="submitBtn" class="btn secondary" disabled>Submit Score</button>
+          </div>
+          <label class="name-field"> 
+            <span>Your name</span>
+            <input type="text" id="playerName" placeholder="Rookie Hunter" maxlength="24" />
+          </label>
+          <p id="controlStatus" class="control-status" role="status" aria-live="polite"></p>
+        </div>
+      </section>
+
+      <main class="main-layout">
+        <section class="arena-panel">
+          <div id="gameArena" class="game-arena">
+            <div id="bug" class="bug" tabindex="0" role="button" aria-label="Bug target"></div>
+            <div id="arenaOverlay" class="arena-overlay hidden" aria-live="polite">
+              <p class="overlay-title">Time!</p>
+              <p class="overlay-score">Round complete — you caught 0 bugs!</p>
+              <div class="overlay-actions">
+                <button class="btn primary" data-action="restart">Restart Hunt</button>
+                <button class="btn secondary" data-action="submit" disabled>Submit Score</button>
+              </div>
+            </div>
+          </div>
+          <p class="arena-hint">Tip: Use the crosshair cursor. Space/Enter also catch the bug when it is focused.</p>
+          <div id="roundAnnouncer" class="sr-only" aria-live="assertive"></div>
+        </section>
+
+        <aside class="leaderboard" aria-live="polite">
+          <header>
+            <h2>🪲 Top Busters</h2>
+            <p>See who has bragging rights.</p>
+          </header>
+          <p id="leaderboardStatus" class="leaderboard-status" role="status">Loading scores…</p>
+          <ol id="leaderboardList" class="leaderboard-list" aria-label="Leaderboard">
+            <li class="leaderboard-empty">No scores yet. Be the first!</li>
+          </ol>
+          <button id="refreshLeaderboard" class="link-button" type="button">Refresh leaderboard</button>
+        </aside>
+      </main>
+
+      <footer class="footer-note">
+        <p>Round ends in 20 seconds automatically. Restart anytime, submit when you are proud!</p>
+      </footer>
+    </div>
+
+    <script src="game.js" defer></script>
+  </body>
+</html>
